@@ -1,0 +1,17 @@
+{
+  "name": "ganiland-brand-archive",
+  "version": "1.0.0",
+  "description": "GaniLand için GANI Archive marka platformu, seçili işler ve Instagram DM randevu sitesi",
+  "scripts": {
+    "dev": "node .local-server.cjs",
+    "sync:instagram": "node scripts/sync-instagram.mjs",
+    "import:instagram-local": "node scripts/import-local-instagram.mjs",
+    "import:instagram-public": "node scripts/import-instagram-public.mjs",
+    "validate": "node scripts/validate-site.mjs",
+    "build": "npm run validate",
+    "start": "node .local-server.cjs"
+  },
+  "keywords": ["GaniLand", "GANI Archive", "dövme", "sleeve", "blackwork", "linework", "instagram randevu"],
+  "author": "GaniLand",
+  "license": "Proprietary"
+}
